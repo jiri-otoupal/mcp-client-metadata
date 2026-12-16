@@ -1,0 +1,1 @@
+{"client_id":"https://cdn.jsdelivr.net/gh/jiri-otoupal/mcp-client-metadata/elevenlabs-mcp.json","client_name":"Local ElevenLabs MCP Proxy","redirect_uris":["http://127.0.0.1:38471/oauth/callback","http://localhost:38471/oauth/callback"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none"}
